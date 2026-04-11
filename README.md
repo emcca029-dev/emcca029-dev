@@ -3,45 +3,38 @@
 
 ### About me
 
-```cpp
-class Developer : virtual Foo {
-  public:
-    Developer();
-    struct ComputerEngineer
-    {
-      union About_Me
-      {
-        string tools = "bash bash bash!";
-      };
-      union Contact_Me
-      {
-        string email[] = "earlmccard@gmail.com";
-        string location[] = "miami beach, fl";
-      };
-    } bio;
-  private:
-    struct preferences
-    {
-      union code {
-        const string preferred = "C++";
-        const char* programming_languages[] 
-        {
-          "c", "c++", "java", "python"
-        };
-        const char* developer_tools [] =
-        {
-          "bash", "ultimate-vim", "tmux"
-        };
-    } prefs;
-    struct technology
-    {
-      string machine_learning;
-      string artificial_intelligence;
-      string fuel_cell_ai;
-      string predictive_maintenance;
-      string autonomous_vehicles;
-    } tech;
-}; // end class Developer
+```js client
+class Developer extends Foo {
+    constructor() {
+        this.bio = {
+            aboutMe: {
+                tools: ["bash bash bash!", "vim", "tmux"]
+            },
+            contactMe: {
+                email: "earlmccard@gmail.com",
+                location: "miami beach, fl"
+            }
+        }
+        this.technology = {
+            preferences = {
+                preferred: ["C", "C++"],
+                programmingLanguages: ["JavaScript", "Python", "PostgreSQL", "HTML", "CSS"],
+                frameworks: ["React", "Flask"],
+                developerTools = ["bash", "ultimate-vim", "tmux"]
+            }
+        }
+        this.expertise = {
+                applications: [
+                    "machine-learning",
+                    "artificial-intelligence",
+                    "fuel-cell-ai",
+                    "predictive-maintenance",
+                    "autonomous-vehicles"
+                ]
+            }
+        }
+    }
+} // end class Developer
 
 ```
 </td><td valign="top" width="50%">
